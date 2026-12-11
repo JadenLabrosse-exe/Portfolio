@@ -1,25 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jaden LaBrosse is a software developer building web apps and games with Python, Java, C++, and Godot. See projects and get in touch.">
+    <meta name="description"
+        content="Jaden LaBrosse is a software developer building web apps and games with Python, Java, C++, and Godot. See projects and get in touch.">
     <meta property="og:image" content="Headshot.webp">
     <title>Jaden LaBrosse | Software Developer Portfolio</title>
     <link rel="canonical" href="https://jadenlabrosse.dev/">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
     <!-------------------------- Header & Navbar Section -------------------------->
-    
-    <header class="header"> 
-        
-        <a href="#" class="logo"><span>Jaden LaBrosse</span></a>
+
+    <header class="header">
+
+        <a href="#about" class="logo">Jaden LaBrosse</a>
 
         <ul class="nav-links">
 
@@ -27,7 +31,7 @@
                 <a href="#skills">Skills</a>
             </li>
 
-            <li> 
+            <li>
                 <a href="#projects">Projects</a>
             </li>
 
@@ -37,11 +41,18 @@
 
         </ul>
 
-        <a href="https://github.com/JadenLabrosse-exe" class="visit-btn" target="_blank"> <!-- Brings user to my Github page -->
+
+        <button id="theme-toggle" class="theme-toggle">
+            <i class='bx bxs-moon'></i>
+        </button>
+
+
+        <a href="https://github.com/JadenLabrosse-exe" class="visit-btn" target="_blank">
+            <!-- Brings user to my Github page -->
             Visit Github
         </a>
 
-        <i class="fa-solid fa-bars" id="menu-icon"></i> <!-- Hamburger menu icon for mobile view -->
+        <i class='bx bx-menu' id="menu-icon"></i> <!-- Hamburger menu icon for mobile view -->
 
     </header>
 
@@ -60,12 +71,10 @@
                     <span>Software Developer</span>
                 </div>
 
-                
-            <a href="Jaden LaBrosse Resume 2026.pdf"
-                download
-                class="btn download-link">
-                Download Resume
-            </a>
+
+                <a href="Jaden LaBrosse Resume 2026.pdf" download class="btn download-link">
+                    Download Resume
+                </a>
 
                 <div class="socials">
                     <a href="https://github.com/JadenLabrosse-exe" target="_blank"> <!-- Github Icon -->
@@ -83,46 +92,46 @@
 
     <section id="skills" class="skills">
 
-    <!-------------------------- Skills Section -------------------------->
+        <!-------------------------- Skills Section -------------------------->
 
-    <h2 class="section-title reveal">
-        Skills
-    </h2>
+        <h2 class="section-title reveal">
+            Skills
+        </h2>
 
-    <div class="skills-info reveal">
+        <div class="skills-info reveal">
 
-        <div class="grid">
-            <div class="grid-card reveal">
-                <i class="fa-mosaic fa-solid fa-globe"></i>
-                <span>Web Development & Design</span>
-                <h3>4 Years</h3>
-                <p>Creating and styling websites using HTML and CSS</p>
+            <div class="grid">
+                <div class="grid-card reveal">
+                    <i class="fa-mosaic fa-solid fa-globe"></i>
+                    <span>Web Development & Design</span>
+                    <h3>4 Years</h3>
+                    <p>Creating and styling websites using HTML and CSS</p>
+                </div>
+
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-terminal"></i>
+                    <span>Software Development</span>
+                    <h3>3 Years</h3>
+                    <p>Making programs using Python, C++, and Java</p>
+                </div>
+
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <span>Information Technology</span>
+                    <h3>4 Years</h3>
+                    <p>Working with computer hardware and solving technical issues</p>
+                </div>
+
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <span>Game Development & Design</span>
+                    <h3>1 Year</h3>
+                    <p>Designing and developing games in Godot using GDScript</p>
+                </div>
             </div>
 
-            <div class="grid-card reveal">
-                <i class="fa-solid fa-terminal"></i>
-                <span>Software Development</span>
-                <h3>3 Years</h3>
-                <p>Making programs using Python, C++, and Java</p>
-            </div>
-
-            <div class="grid-card reveal">
-                <i class="fa-solid fa-screwdriver-wrench"></i>
-                <span>Information Technology</span>
-                <h3>4 Years</h3>
-                <p>Working with computer hardware and solving technical issues</p>
-            </div>
-
-            <div class="grid-card reveal">
-                <i class="fa-solid fa-gamepad"></i>
-                <span>Game Development & Design</span>
-                <h3>1 Year</h3>
-                <p>Designing and developing games in Godot using GDScript</p>
-            </div>
+            <img src="Jaden.jpg" alt="" class="reveal">
         </div>
-
-        <img src="Jaden.jpg" alt="" class="reveal">
-    </div>
 
     </section>
 
@@ -130,47 +139,48 @@
 
     <section id="projects" class="projects">
 
-    <h2 class="section-title reveal">
-        Current Projects
-    </h2>
+        <h2 class="section-title reveal">
+            Current Projects
+        </h2>
 
-    <div class="projects-grid">
+        <div class="projects-grid">
 
-        <div class="project-card reveal">
-            <img src="Portfolio Homepage.png" alt="Website">
-            <h3>This Website</h3>
-            <p>Maintaining a Personal Portfolio Website Showcasing My Projects and Skills</p>
-            <div class="btn-group">
-                <a href="https://github.com/JadenLabrosse-exe/Portfolio" class="btn" target="_blank">
-                    Github Repo
-                </a>
+            <div class="project-card reveal">
+                <img src="Portfolio Homepage.png" alt="Website">
+                <h3>This Website</h3>
+                <p>Maintaining a Personal Portfolio Website Showcasing My Projects and Skills</p>
+                <div class="btn-group">
+                    <a href="https://github.com/JadenLabrosse-exe/Portfolio" class="btn" target="_blank">
+                        Github Repo
+                    </a>
+                </div>
             </div>
-        </div>
 
-        <div class="project-card reveal">
-            <img src="Shoestring.png" alt="App">
-            <h3>Shoestring</h3>
-            <p>Building a Budgeting App Using Python and Flutter</p>
-            <div class="btn-group">
-                <a href="https://github.com/JadenLabrosse-exe/Shoestring" class="btn" target="_blank">
-                    Github Repo
-                </a>
+            <div class="project-card reveal">
+                <img src="Shoestring.png" alt="App">
+                <h3>Shoestring</h3>
+                <p>Building a Budgeting App Using Python and Flutter</p>
+                <div class="btn-group">
+                    <a href="https://github.com/JadenLabrosse-exe/Shoestring" class="btn" target="_blank">
+                        Github Repo
+                    </a>
+                </div>
             </div>
-        </div>
 
-        <div class="project-card reveal">
-            <img src="Godot Game Engine.webp" alt="Game">
-            <h3>Game</h3>
-            <p>Creating a Tower Defense Game Using Godot and GDScript</p>
-        </div>
+            <div class="project-card reveal">
+                <img src="Godot Game Engine.webp" alt="Game">
+                <h3>Game</h3>
+                <p>Creating a Tower Defense Game Using Godot and GDScript</p>
+            </div>
 
-        <div class="project-card reveal">
-            <img src="CTL-landing-page.png" alt="Website">
-            <h3>Cambodia Town Lowell Culture Museum</h3>
-            <p>Collaborating with Cambodia Town Lowell Nonprofit Organization to Develop Its Cultural Museum Website</p>
-        </div>
+            <div class="project-card reveal">
+                <img src="CtlPage.png" alt="Website">
+                <h3>Cambodia Town Lowell Culture Museum</h3>
+                <p>Collaborating with Cambodia Town Lowell Nonprofit Organization to Develop Its Cultural Museum Website
+                </p>
+            </div>
 
-    </div>
+        </div>
 
     </section>
 
@@ -183,7 +193,8 @@
         </h2>
 
         <div class="contact-info reveal">
-            <p>If you would like to get in touch with me, please reach out via email. I am always open to discussing new opportunities, collaborations, or any questions you may have.</p>
+            <p>If you would like to get in touch with me, please reach out via email. I am always open to discussing new
+                opportunities, collaborations, or any questions you may have.</p>
 
             <div class="contact-details">
                 <p>Email: <a href="mailto:jadenlabrosse@gmail.com">jadenlabrosse@gmail.com</a></p>
@@ -216,7 +227,8 @@
         <p class="copyright">Copyright &copy; 2026 | Jaden LaBrosse</p>
 
     </footer>
-                
+
     <script src="script.js"></script>
 </body>
+
 </html>
