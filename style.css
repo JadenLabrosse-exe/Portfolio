@@ -744,6 +744,10 @@ footer ul li a {
         width: 80vw;
     }
 
+    .skills-info img {
+        display: none;
+    }
+
     .input-box input {
         padding: 0.5rem 3rem;
         width: 80%;
